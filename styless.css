@@ -1,0 +1,76 @@
+:root{
+  --brand-500: #2563eb;   /* Azul principal */
+  --brand-600: #1e40af;   /* Azul oscuro */
+  --accent: #06b6d4;      /* Cian para acentos */
+  --muted: #6b7280;       /* Texto secundario */
+  --bg-hero-start: #0f172a;
+  --bg-hero-end: #1e293b;
+  --radius: .6rem;
+  --max-width: 1100px;
+}
+
+/* Tipografías: Poppins (titulos), Inter (cuerpo) */
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #0f172a;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+
+/* Hero */
+#hero{
+  background: linear-gradient(135deg, var(--bg-hero-start) 0%, var(--bg-hero-end) 100%);
+  padding-top:4.5rem;
+  padding-bottom:4.5rem;
+}
+
+/* Headings use Poppins */
+h1,h2,h3,h4,h5{
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #fff;
+}
+
+/* Make hero headings stand out */
+#hero h1{
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+/* Light emphasis text in hero */
+.text-light-emphasis{
+  color: rgba(255,255,255,0.85);
+}
+
+/* Profile image style */
+.profile-img{
+  max-width: 320px;
+  border-radius: var(--radius);
+  transform: translateY(-10px);
+}
+
+/* Card accents */
+.card .badge{
+  border-radius: .4rem;
+}
+
+/* Accessibility helpers */
+a:focus, button:focus, .btn:focus{
+  outline: 3px solid rgba(37,99,235,0.18);
+  outline-offset: 3px;
+}
+
+/* Footer */
+footer{
+  background: linear-gradient(180deg, #0b1220, #071124);
+}
+
+/* Responsive tweaks */
+@media (max-width: 991px){
+  #hero{
+    text-align: center;
+  }
+  #hero .profile-img{
+    display: none;
+  }
+}
